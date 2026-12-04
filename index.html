@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Головна — Книжковий підбір</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="loader">Завантаження... ♡</div>
+    <header class="header">
+        <div class="logo">
+            <a href="index.html">Книжковий підбір</a>
+        </div>
+        <nav class="nav">
+            <ul class="nav-list">
+                <li><a href="index.html" class="active">Головна</a></li>
+                <li><a href="about.html">Про проєкт</a></li>
+                <li><a href="contacts.html">Контакти</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <section class="hero">
+            <div class="hero-text">
+                <h1>Обери книгу цього дня!</h1>
+                <p>Ласкаво просимо на сайт підбору книжок! Тут ви зможете знайти ідеальну книгу відповідно до вашого настрою, бажаної атмосфери та сезону.</p>
+                <a href="#book-picker" class="btn">Підібрати книгу</a>
+            </div>
+            <div class="hero-image">
+                <img src="book1.jpg" alt="Книги для читання">
+            </div>
+        </section>
+
+        <section id="media" class="picker-section">
+            <h2>Атмосфера для читання</h2>
+            <p>Увімкніть затишну музику на фоні, поки обираєте книгу:</p>
+            <audio controls style="margin-top: 15px; width: 100%; max-width: 400px;">
+                <source src="music.mp3" type="audio/mpeg">
+                Ваш браузер не підтримує аудіоплеєр.
+            </audio>
+        </section>
+
+        <section id="book-picker" class="picker-section">
+            <h2>Підібрати книгу за настроєм, атмосферою та сезоном</h2>
+            
+            <p><strong>За настроєм:</strong></p>
+            <div class="picker-buttons">
+                <a href="#book-1" class="btn">Хочу щось затишне</a>
+                <a href="#book-2" class="btn">Хочу магії та пригод</a>
+                <a href="#book-3" class="btn">Хочу світлої історії</a>
+            </div>
+
+            <p style="margin-top: 25px;"><strong>За атмосферою:</strong></p>
+            <div class="picker-buttons">
+                <a href="#book-4" class="btn">Моторошна атмосфера</a>
+                <a href="#book-5" class="btn">Романтична атмосфера</a>
+                <a href="#book-6" class="btn">Чарівна атмосфера</a>
+            </div>
+
+            <p style="margin-top: 25px;"><strong>За сезоном:</strong></p>
+            <div class="picker-buttons">
+                <a href="#book-7" class="btn">Осіння книга</a>
+                <a href="#book-8" class="btn">Перед Новим роком</a>
+            </div>
+        </section>
+
+        <section id="books-list" class="cards-section">
+            <h2>Популярні книги</h2>
+            <div class="cards-container">
+                <article id="book-1" class="card">
+                    <img src="prince.jpg" alt="Маленький принц">
+                    <h3>«Маленький принц» — А. де Сент-Екзюпері</h3>
+                    <p><strong>Настрій:</strong> філософський та затишний.</p>
+                    <p>Зворушлива історія про дружбу, любов і важливість простих речей, яку хочеться перечитувати в будь-якому віці.</p>
+                </article>
+
+                <article id="book-2" class="card">
+                    <img src="harry.jpg" alt="Гаррі Поттер">
+                    <h3>«Гаррі Поттер і філософський камінь» — Дж. К. Роулінг</h3>
+                    <p><strong>Атмосфера:</strong> чарівна та пригодницька.</p>
+                    <p>Ідеальний вибір для затишних осінніх або зимових вечорів, коли хочеться поринути у світ магії.</p>
+                </article>
+
+                <article id="book-3" class="card">
+                    <img src="ann.jpg" alt="Енн із Зелених Дахів">
+                    <h3>«Енн із Зелених Дахів» — Л. М. Монтгомері</h3>
+                    <p><strong>Сезон:</strong> весна та літо.</p>
+                    <p>Світла та натхненна книга про дівчинку з багатою уявою, яка вчить радіти кожному дню.</p>
+                </article>
+
+                <article id="book-4" class="card">
+                    <img src="coraline.jpg" alt="Кораліна">
+                    <h3>«Кораліна» — Ніл Ґейман</h3>
+                    <p><strong>Атмосфера:</strong> моторошна та загадкова.</p>
+                    <p>Таємнича історія про дівчинку, яка знаходить за зачиненими дверима інший, на перший погляд ідеальний, але небезпечний світ.</p>
+                </article>
+
+                <article id="book-5" class="card">
+                    <img src="pride.jpg" alt="Гордість і упередження">
+                    <h3>«Гордість і упередження» — Джейн Остін</h3>
+                    <p><strong>Атмосфера:</strong> романтична та вишукана.</p>
+                    <p>Класична історія про кохання, почуття та вміння бачити справжню сутність людини попри перше враження.</p>
+                </article>
+
+                <article id="book-6" class="card">
+                    <img src="howl.jpg" alt="Мандрівний замок Хаула">
+                    <h3>«Мандрівний замок Хаула» — Діана Вінн Джонс</h3>
+                    <p><strong>Атмосфера:</strong> казкова та чарівна.</p>
+                    <p>Неймовірна казка про закляття, мандрівний замок, вогняного демона та силу справжньої доброти.</p>
+                </article>
+
+                <article id="book-7" class="card">
+                    <img src="autumn.jpg" alt="Таємний сад">
+                    <h3>«Таємний сад» — Френсіс Годжсон Бернетт</h3>
+                    <p><strong>Сезон:</strong> затишна осінь.</p>
+                    <p>Атмосферна історія про старий маєток, загадковий сад за високою стіною та дива, які змінюють людей на краще.</p>
+                </article>
+
+                <article id="book-8" class="card">
+                    <img src="cristmas.jpg" alt="Різдвяна пісня в прозі">
+                    <h3>«Різдвяна пісня в прозі» — Чарльз Дікенс</h3>
+                    <p><strong>Сезон:</strong> перед Новим роком та Різдвом.</p>
+                    <p>Класична зимова казка про диво, доброту та святковий настрій, яка дарує відчуття справжнього свята.</p>
+                </article>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <p>&copy; 2026. Розробила Астафьєва Тетяна. Навчальний проєкт.</p>
+        <p style="font-size: 13px;">Обкладинки книг та аудіофайли використані з відкритих джерел виключно з навчальною метою.</p>
+    </footer>
+</body>
+</html>

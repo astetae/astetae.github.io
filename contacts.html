@@ -32,15 +32,57 @@
 
                 <article class="card">
                     <h3>📚 Про автора</h3>
-                    <p>Сайт розробила <strong>Астафьєва Тетяна</strong> в рамках практичної роботи зі створення та публікації вебсайтів на GitHub Pages.</p>
+                    <p>Сайт розробила <strong>Астафьєва Тетяна</strong> </p>
                 </article>
+            </div>
+        </section>
+        <section class="picker-section feedback-wrapper">
+            <h2>Зворотній зв'язок</h2>
+            <p class="feedback-subtitle">Залиште свій коментар, відгук, пропозицію чи скаргу щодо роботи «Книжкового підбору»:</p>
+
+            <form id="feedbackForm" action="https://formspree.io/f/mvkajnow" method="POST" class="feedback-form">
+                <div class="form-group">
+                    <label for="userName">Ваше ім'я:</label>
+                    <input type="text" id="userName" name="name" placeholder="Введіть ваше ім'я" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="userEmail">Електронна пошта:</label>
+                    <input type="email" id="userEmail" name="email" placeholder="example@mail.com" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="messageType">Тип повідомлення:</label>
+                    <select id="messageType" name="type" required>
+                        <option value="Коментар">Коментар</option>
+                        <option value="Відгук">Відгук</option>
+                        <option value="Пропозиція">Пропозиція</option>
+                        <option value="Скарга">Скарга</option>
+                    </select>
+                </div>
+
+                <div class="form-group">
+                    <label for="messageText">Текст повідомлення:</label>
+                    <textarea id="messageText" name="message" rows="4" placeholder="Напишіть ваше повідомлення тут..." required></textarea>
+                </div>
+
+                <button type="submit" class="btn submit-btn">Надіслати</button>
+                <p id="formStatus" class="form-status"></p>
+            </form>
+            <div class="messages-container">
+                <h3>Надіслані повідомлення</h3>
+                <div id="messagesList" class="messages-list">
+                    <p class="empty-msg">Повідомлень поки немає. </p>
+                </div>
             </div>
         </section>
     </main>
 
     <footer class="footer">
-        <p>&copy; 2026. Розробила Астафьєва Тетяна. Навчальний проєкт.</p>
+        <p>&copy; 2026. Розробила Астафьєва Тетяна.</p>
         <p><a href="index.html">← Повернутися на Головну</a></p>
     </footer>
+
+    <script src="script.js"></script>
 </body>
 </html>
